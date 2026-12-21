@@ -9350,7 +9350,7 @@ fecha,anio,mes,dia,estacion,costa,sst_min,sst_max,sst_90,anomalia,hotspot,dhw,al
 2010-08-06,2010,8,6,panama_atlantic_east,Caribe,28.99,29.84,29.78,1.6145,1.33,7.0286,3,False,True
 2010-08-07,2010,8,7,panama_atlantic_east,Caribe,28.77,29.84,29.65,1.4629,1.23,7.2043,3,False,True
 2010-08-08,2010,8,8,panama_atlantic_east,Caribe,28.59,29.89,29.85,1.9255,1.33,7.3943,3,False,True
-2010-08-09,2010,8,9,panama_atlantic_east,Caribe,29.1,30.0,29.96,2.0323,1.43,7.5986,3,False,True
+2010-08-09,2010,8,9,panama_atlantic_east,Caribe,29.1,30.0,29.96,2.0323,1.43,7.5986,3,True,True
 2010-08-10,2010,8,10,panama_atlantic_east,Caribe,29.31,29.88,29.8,1.6065,1.36,7.7929,3,False,True
 2010-08-11,2010,8,11,panama_atlantic_east,Caribe,29.17,29.85,29.77,1.5552,1.34,7.9843,3,False,True
 2010-08-12,2010,8,12,panama_atlantic_east,Caribe,28.72,29.9,29.77,1.5548,1.36,8.1786,4,False,True
@@ -15326,6 +15326,7 @@ fecha,anio,mes,dia,estacion,costa,sst_min,sst_max,sst_90,anomalia,hotspot,dhw,al
 2026-12-16,2026,12,16,panama_atlantic_east,Caribe,28.81,29.65,29.42,1.651,0.82,15.21,5,False,False
 2026-12-17,2026,12,17,panama_atlantic_east,Caribe,28.61,29.44,29.24,1.4826,0.66,14.9986,5,False,False
 2026-12-18,2026,12,18,panama_atlantic_east,Caribe,28.63,29.56,29.25,1.5239,0.68,14.7814,1,False,False
+2026-12-19,2026,12,19,panama_atlantic_east,Caribe,28.7,29.43,29.29,1.5839,0.71,14.5457,1,False,False
 1985-01-01,1985,1,1,panama_atlantic_west,Caribe,27.09,27.47,27.36,0.0913,0.0,,,False,True
 1985-01-02,1985,1,2,panama_atlantic_west,Caribe,26.98,27.36,27.27,0.0206,0.0,,,False,True
 1985-01-03,1985,1,3,panama_atlantic_west,Caribe,26.65,26.97,26.91,-0.321,0.0,,,False,True
@@ -30653,6 +30654,7 @@ fecha,anio,mes,dia,estacion,costa,sst_min,sst_max,sst_90,anomalia,hotspot,dhw,al
 2026-12-16,2026,12,16,panama_atlantic_west,Caribe,28.52,29.24,28.93,1.3945,0.53,11.8929,1,False,False
 2026-12-17,2026,12,17,panama_atlantic_west,Caribe,28.62,29.35,29.22,1.7245,0.7,11.6971,1,False,False
 2026-12-18,2026,12,18,panama_atlantic_west,Caribe,28.7,29.4,29.23,1.7658,0.69,11.49,1,False,False
+2026-12-19,2026,12,19,panama_atlantic_west,Caribe,28.79,29.31,29.11,1.7029,0.72,11.3029,1,False,False
 1985-01-01,1985,1,1,panama_pacific_east,Pacífico,26.63,27.28,26.66,-0.1784,0.0,,,False,True
 1985-01-02,1985,1,2,panama_pacific_east,Pacífico,26.55,27.16,26.57,-0.2406,0.0,,,False,True
 1985-01-03,1985,1,3,panama_pacific_east,Pacífico,26.45,27.0,26.48,-0.3129,0.0,,,False,True
@@ -45980,6 +45982,7 @@ fecha,anio,mes,dia,estacion,costa,sst_min,sst_max,sst_90,anomalia,hotspot,dhw,al
 2026-12-16,2026,12,16,panama_pacific_east,Pacífico,29.53,30.26,29.77,2.4468,1.79,20.69,7,True,False
 2026-12-17,2026,12,17,panama_pacific_east,Pacífico,29.27,29.98,29.56,2.2755,1.57,20.6914,7,True,False
 2026-12-18,2026,12,18,panama_pacific_east,Pacífico,29.11,29.77,29.52,2.1084,1.33,20.6386,7,False,False
+2026-12-19,2026,12,19,panama_pacific_east,Pacífico,28.86,30.03,29.55,2.1345,1.32,20.5871,7,False,False
 1985-01-01,1985,1,1,panama_pacific_west,Pacífico,27.75,28.24,27.93,-0.4026,0.0,,,False,True
 1985-01-02,1985,1,2,panama_pacific_west,Pacífico,27.9,28.5,28.2,-0.1074,0.0,,,False,True
 1985-01-03,1985,1,3,panama_pacific_west,Pacífico,27.76,28.3,28.0,-0.3339,0.0,,,False,True
@@ -61307,3 +61310,4 @@ fecha,anio,mes,dia,estacion,costa,sst_min,sst_max,sst_90,anomalia,hotspot,dhw,al
 2026-12-16,2026,12,16,panama_pacific_west,Pacífico,30.83,31.28,31.16,2.9116,2.47,19.3286,6,True,False
 2026-12-17,2026,12,17,panama_pacific_west,Pacífico,30.69,31.31,31.14,2.8887,2.36,19.48,6,True,False
 2026-12-18,2026,12,18,panama_pacific_west,Pacífico,30.47,31.32,31.17,2.8132,2.21,19.6114,6,True,False
+2026-12-19,2026,12,19,panama_pacific_west,Pacífico,30.16,31.29,31.09,2.7035,2.14,19.6957,6,True,False
